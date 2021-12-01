@@ -22,6 +22,8 @@ Convert data to tensors
 
 Normalize data
 
+#Model architecture
+We are using a sequential model with [number] dense layers. 
 
 ## Training the model
 
