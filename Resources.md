@@ -8,6 +8,8 @@
 
 [TensorFlow.js Tutorials](https://www.tensorflow.org/js)
 
+[TensorFlow.js — Making Predictions from 2D Data](https://codelabs.developers.google.com/codelabs/tfjs-training-regression/index.html#0)
+
 [(Youtube) Sign Language Detection using ACTION RECOGNITION](https://youtu.be/doDUihpj6ro)
 
 [Interpreting Hand Gestures and Sign Language in the Webcam with AI using TensorFlow.js](https://www.codeproject.com/Articles/5272777/Interpreting-Hand-Gestures-and-Sign-Language-in-th)
