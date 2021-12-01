@@ -26,6 +26,43 @@ Normalize data
 We are using a sequential model with [number] dense layers. 
 
 ## Training the model
+### x_train and y_train
+
+**x_train will not contain labels, it will contain 63 point/values**
+
+- x-train will be an array with a length of 63 points or values in our case
+- does not contain labels
+
+**Example: x-train: 1000 x 63 (in the case we put in 1000 data points)**
+
+
+**y_train = array consisting of 0s and 1s** 
+
+- array length will be 26 (26 letters in the alphabet)
+- Will be an array of arrays where the inner array indicates the correct category with a "1"
+
+E**xample: y-train: 1000 x 26 (in the case we put in 1000 data points)**
+
+For the first three letters A, B, C
+[ [1, 0, 0], [0, 0, 1], [0, 1, 0] ] = a, c, b
+
+---
+
+### Separating x_train and y_train
+
+1) Take categories and convert them into an array of numbers consisting of 0s and 1s.
+
+1 will indicate the correct index of that specific category, and 0s will take up the remainder of the indices.
+
+Example: Converting the category "A" into an array that represents (a, b, c) would result in [1, 0, 0]  where the idx 0 represent "A"
+
+2) Shuffle data before you split up x_train and y_train so we can prevent training the data in order
+
+Example: We don't want to train all the "A's" first then "B's", etc... They should be trained in random order
+
+3) Once the x_train and y_train are shuffled and separated, the nth row of x_train should correspond with the y_train
+
+---
 
 ## Making Predictions
 
