@@ -16,6 +16,12 @@ Data collection is done using the index.html file in ASL_Trainer.
 * Click "Stop training" to output the collected data as a .csv file to your local machine. 
 
 ## Data formatting and preparing for training
+Shuffle data
+
+Convert data to tensors
+
+Normalize data
+
 
 ## Training the model
 
