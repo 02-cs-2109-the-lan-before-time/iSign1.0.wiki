@@ -26,22 +26,22 @@ Normalize data
 We are using a sequential model with [number] dense layers. 
 
 ## Training the model
-### x_train and y_train
 
-**x_train will not contain labels, it will contain 63 point/values**
-
-- x-train will be an array with a length of 63 points or values in our case
-- does not contain labels
+**x_train: 63 point/values that correspond to coordinates in the hand**
+- An array with a length of 63 values (21 hand coordinates * 3)
 
 **Example: x-train: 1000 x 63 (in the case we put in 1000 data points)**
 
 
-**y_train = array consisting of 0s and 1s** 
+**y_train: A label that identifies 1 of 26 letters
+- An array consisting of 0s and 1s** 
+- Array length of 26 (26 letters in the alphabet)
+- A "1" will be placed in the index that corresponds with the correct letter, the rest of the indices in the array will hold "0"
 
-- array length will be 26 (26 letters in the alphabet)
-- Will be an array of arrays where the inner array indicates the correct category with a "1"
-
-E**xample: y-train: 1000 x 26 (in the case we put in 1000 data points)**
+**Example:**
+- Array for the letter "a": [1, 0, 0, ...]
+- Array for the letter "b": [0, 1, 0, ...]
+- Array for the letter "c": [0, 0, 1, ...]
 
 For the first three letters A, B, C
 [ [1, 0, 0], [0, 0, 1], [0, 1, 0] ] = a, c, b
