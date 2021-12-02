@@ -50,13 +50,9 @@ An array with 3 data points holding the first three letters:[ [1, 0, 0], [0, 0, 
 ### Separating x_train and y_train
 
 1) Take categories and convert them into an array of numbers consisting of 0s and 1s.
-
-1 will indicate the correct index of that specific category, and 0s will take up the remainder of the indices.
-
-Example: Converting the category "A" into an array that represents (a, b, c) would result in [1, 0, 0]  where the idx 0 represent "A"
+"1" will be placed in the correct index of the array, and 0s will take up the remainder of the indices.
 
 2) Shuffle data before you split up x_train and y_train so we can prevent training the data in order
-
 Example: We don't want to train all the "A's" first then "B's", etc... They should be trained in random order
 
 3) Once the x_train and y_train are shuffled and separated, the nth row of x_train should correspond with the y_train
