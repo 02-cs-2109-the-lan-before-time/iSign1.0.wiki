@@ -43,8 +43,7 @@ We are using a sequential model with [number] dense layers.
 - Array for the letter "b": [0, 1, 0, ...]
 - Array for the letter "c": [0, 0, 1, ...]
 
-For the first three letters A, B, C
-[ [1, 0, 0], [0, 0, 1], [0, 1, 0] ] = a, c, b
+An array with 3 data points holding the first three letters:[ [1, 0, 0], [0, 0, 1], [0, 1, 0] ] = a, c, b
 
 ---
 
