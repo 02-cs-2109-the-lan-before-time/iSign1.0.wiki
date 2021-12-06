@@ -65,10 +65,10 @@ Example: We don't want to train all the "A's" first then "B's", etc... They shou
 2) Convert result tensor to an array shaped as number_of_test_inputs x4 store it as prediction.
 
 3) Map through the prediction array to convert it into labels using the encoder function. 
-   i.e from tensor array to [[0,0,1,...,0],[0,1,0...,0]...].
+   - i.e from tensor array to [[0,0,1,...,0],[0,1,0...,0]...].
 
 4) Translate one_hot_array label prediction to letter. 
-   i.e from [[0,0,1,...,0],[0,1,0...,0]...] to [c,b,...].
+   - i.e from [[0,0,1,...,0],[0,1,0...,0]...] to [c,b,...].
 
 5) Compare one_hot_array prediction with test_labels to see how well the model does.
-   i.e amount of matched/ test labels length.
+   - i.e amount of matched/ test labels length.
