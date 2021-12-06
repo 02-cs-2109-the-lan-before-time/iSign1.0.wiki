@@ -60,4 +60,12 @@ Example: We don't want to train all the "A's" first then "B's", etc... They shou
 ---
 
 ## Making Predictions
+1) Feeding the model with the testing data to ``model.predict()``. It runs prediction on the testing data which takes data in a tensor format and returns a tensor. 
 
+2) Convert result tensor to an array shaped as number_of_test_inputs x4 store it as prediction.
+
+3) Map through the prediction array to convert it into labels using the encoder function. i.e from tensor array to [0,0,1,...0].
+
+4) Translate one_hot_array label prediction to letter. 
+
+5) Compare one_hot_array prediction with test_labels see how well the model does.
