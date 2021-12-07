@@ -15,47 +15,79 @@ Data collection is done using the index.html file in ASL_Trainer.
 * Click on the button with the label you want to begin capturing data from. When a hand is detected, the x, y, and z coordinates of each of the 21 landmarks will be recorded until the hand is no longer detected or when another button is clicked. 
 * Click "Stop training" to output the collected data as a .csv file to your local machine. 
 
-## Data formatting and preparing for training
-Shuffle data
+---
 
-Convert data to tensors
+## **Data formatting and preparing for training**
 
-Normalize data
+1) Load the data from the csv file
 
-#Model architecture
-We are using a sequential model with [number] dense layers. 
+2) Shuffle data
 
-## Training the model
+3) Convert data to tensors
+
+4) Normalize data
+
+**Model architecture:** A sequential model with [number] dense layers is used.
+
+### **Building the model**
+
+After the data is shuffled,  a Sequential model is created. A linear stack of layers is added to the model through the add() method where each layer has **exactly one input tensor and one output tensor**.
+
+An input layer with 64 weights for each of the 63 input features of the data is added to the model.
+
+The output layer is normalized to **align the probability distributions of adjusted values.
+
+---
+
+### Preparing Data
+
+**1) Shuffling and splitting data**
+
+The shuffled data is split into two separate categories with a ratio of 80:20: 
+
+- A training set (80%)
+
+- A test set (20%)
+
+**2) Defining input and label data: x_train(input data) and y_train(labels)**
+
+The hand coordinate values(columns 0 - 62) in each row of data is separated from the labels of the letters(column 63)
 
 **x_train: 63 point/values that correspond to coordinates in the hand**
-- An array with a length of 63 values (21 hand coordinates * 3)
 
-**Example: x-train: 1000 x 63 (in the case we put in 1000 data points)**
+An array with a length of 63 values (21 hand coordinates * 3)
 
+**y_train: letter labels**
 
-**y_train: A label that identifies 1 of 26 letters
-- An array consisting of 0s and 1s** 
-- Array length of 26 (26 letters in the alphabet)
-- A "1" will be placed in the index that corresponds with the correct letter, the rest of the indices in the array will hold "0"
+One hot encoding is used to generate and output an array with a length of 26, consisting of 0s and 1s accordingly which indicates the appropriate letter label.
+
+A "1" is placed in the index that corresponds with the correct letter, the rest of the indices in the array will hold "0".
 
 **Example:**
+
 - Array for the letter "a": [1, 0, 0, ...]
 - Array for the letter "b": [0, 1, 0, ...]
 - Array for the letter "c": [0, 0, 1, ...]
 
-An array with 3 data points holding the first three letters:[ [1, 0, 0], [0, 0, 1], [0, 1, 0] ] = a, c, b
-
 ---
 
-### Separating x_train and y_train
+### **Training the model**
 
-1) Take categories and convert them into an array of numbers consisting of 0s and 1s.
-"1" will be placed in the correct index of the array, and 0s will take up the remainder of the indices.
+First, the following arguments specifying a loss, metrics, and an optimizer are passed to the compile() method:
 
-2) Shuffle data before you split up x_train and y_train so we can prevent training the data in order
-Example: We don't want to train all the "A's" first then "B's", etc... They should be trained in random order
+**Optimizer:** Adam Algorithm (a stochastic gradient descent method that is based on adaptive estimation of first-order and second-order moments)
 
-3) Once the x_train and y_train are shuffled and separated, the nth row of x_train should correspond with the y_train
+**Loss:** MeanSquaredError (Computes the mean of squares of errors between labels and predictions.) 
+
+**Metrics: "**mse" (Mean Squared Error)
+
+**Other metrics:**
+
+**Batch size (Total number of input data values introduced to the model at once):** 32
+
+**Epochs (Number of times the ENTIRE dataset is passed forward and backward through the neural network):** 50 
+
+Input data and labels are passed to the fit() method which trains the model in batches and iterated for the given number of epochs defined previously.
 
 ---
 
