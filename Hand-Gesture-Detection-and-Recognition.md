@@ -26,7 +26,9 @@ Data collection is done using the index.html file in ASL_Trainer.
 
 4) Normalize data
 
-**Model architecture:** A sequential model with [number] dense layers is used.
+**Model architecture:** A sequential model with [number] dense layers are used.
+
+---
 
 ### **Building the model**
 
