@@ -76,17 +76,17 @@ The shuffled data is split into two separate categories with a ratio of 80:20:
 
 First, the following arguments specifying a loss, metrics, and an optimizer are passed to the compile() method:
 
-**Optimizer:** Adam Algorithm (a stochastic gradient descent method that is based on adaptive estimation of first-order and second-order moments)
+- **Optimizer:** Adam Algorithm (a stochastic gradient descent method that is based on adaptive estimation of first-order and second-order moments)
 
-**Loss:** MeanSquaredError (Computes the mean of squares of errors between labels and predictions.) 
+- **Loss:** MeanSquaredError (Computes the mean of squares of errors between labels and predictions.) 
 
-**Metrics: "**mse" (Mean Squared Error)
+- **Metrics: 'mse' (Mean Squared Error)
 
 **Other metrics:**
 
-**Batch size (Total number of input data values introduced to the model at once):** 32
+- **Batch size (Total number of input data values introduced to the model at once):** 32
 
-**Epochs (Number of times the ENTIRE dataset is passed forward and backward through the neural network):** 50 
+- **Epochs (Number of times the ENTIRE dataset is passed forward and backward through the neural network):** 50 
 
 Input data and labels are passed to the fit() method which trains the model in batches and iterated for the given number of epochs defined previously.
 
