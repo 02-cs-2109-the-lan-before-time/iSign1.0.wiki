@@ -78,9 +78,9 @@ First, the following arguments specifying a loss, metrics, and an optimizer are 
 
 - **Optimizer:** Adam Algorithm (a stochastic gradient descent method that is based on adaptive estimation of first-order and second-order moments)
 
-- **Loss:** MeanSquaredError (Computes the mean of squares of errors between labels and predictions.) 
+- **Loss:** MeanSquaredError (Computes the mean of squares of errors between labels and predictions) 
 
-- **Metrics: 'mse' (Mean Squared Error)
+- **Metrics:** 'mse' (Mean Squared Error)
 
 **Other metrics:**
 
