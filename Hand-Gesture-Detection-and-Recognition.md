@@ -18,7 +18,6 @@ Data collection is done using the index.html file in ASL_Trainer.
 ---
 
 ## **Data formatting and preparing for training**
-
 1) Load the data from the csv file
 
 2) Shuffle data
