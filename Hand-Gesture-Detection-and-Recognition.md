@@ -52,17 +52,17 @@ The shuffled data is split into two separate categories with a ratio of 80:20:
 
 **2) Defining input and label data: x_train(input data) and y_train(labels)**
 
-The hand coordinate values(columns 0 - 62) in each row of data is separated from the labels of the letters(column 63)
+- The hand coordinate values(columns 0 - 62) in each row of data is separated from the labels of the letters(column 63)
 
 **x_train: 63 point/values that correspond to coordinates in the hand**
 
-An array with a length of 63 values (21 hand coordinates * 3)
+- An array with a length of 63 values (21 hand coordinates * 3)
 
 **y_train: letter labels**
 
-One hot encoding is used to generate and output an array with a length of 26, consisting of 0s and 1s accordingly which indicates the appropriate letter label.
+- One hot encoding is used to generate and output an array with a length of 26, consisting of 0s and 1s accordingly which indicates the appropriate letter label.
 
-A "1" is placed in the index that corresponds with the correct letter, the rest of the indices in the array will hold "0".
+- A "1" is placed in the index that corresponds with the correct letter, the rest of the indices in the array will hold "0".
 
 **Example:**
 
