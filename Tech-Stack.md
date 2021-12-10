@@ -8,4 +8,3 @@
  
 [React](https://reactjs.org/) : A Javascript library for building component-based, interactive user interfaces
 
-[Express](http://expressjs.com) : A Node.js backend web application framework 
