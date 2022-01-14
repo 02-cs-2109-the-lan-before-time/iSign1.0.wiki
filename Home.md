@@ -7,7 +7,7 @@ Download iSign onto your local drive:
 * npm run start-dev
 
 ## Deployment
-[iSign on Heroku](http://google.com) (UPDATE LINK ONCE DEPLOYED***)
+[iSign](https://isign-43075.web.app/)
 
 ## Meet the Team
 iSign is an interactive ASL learning web application that we built in 2 weeks for the Grace Hopper/Fullstack Academy capstone project!
